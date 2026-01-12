@@ -1,0 +1,50 @@
+ <!DOCTYPE html>
+  <html lang="en">
+  <head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>Task Manager</title>
+      <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+      <div class="container">
+          <h1>Task Manager</h1>
+          <h2> Created by Muhammad Qasim </h2>
+
+          <!-- Add Task Form -->
+          <h2>Add Task</h2>
+          <form id="addTaskForm">
+              <label for="title">Title:</label>
+              <input type="text" id="title" name="title" required><br><br>
+              <label for="description">Description:</label>
+              <textarea id="description" name="description"></textarea><br><br>
+              <button type="submit">Add Task</button>
+          </form>
+
+          <!-- Task List -->
+          <h2>Tasks</h2>
+          <div id="taskList">
+              <!-- Tasks will be displayed here -->
+          </div>
+
+          <!-- Update Task Form (initially hidden) -->
+          <div id="updateTaskForm" style="display: none;">
+              <h2>Update Task</h2>
+              <input type="hidden" id="updateTaskId">
+              <label for="updateTitle">Title:</label>
+              <input type="text" id="updateTitle" name="updateTitle" required><br><br>
+              <label for="updateDescription">Description:</label>
+              <textarea id="updateDescription" name="updateDescription"></textarea><br><br>
+              <label for="updateStatus">Status:</label>
+              <select id="updateStatus" name="updateStatus">
+                  <option value="pending">Pending</option>
+                  <option value="in progress">In Progress</option>
+                  <option value="completed">Completed</option>
+              </select><br><br>
+              <button type="button" id="updateTaskButton">Update Task</button>
+              <button type="button" id="cancelUpdateButton">Cancel</button>
+          </div>
+      </div>
+      <script src="script.js"></script>
+  </body>
+  </html>

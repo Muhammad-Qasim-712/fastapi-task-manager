@@ -13,8 +13,8 @@ Python 3.12, FastAPI, Pydantic, pytest, HTML, CSS, JavaScript
 You need [uv](https://docs.astral.sh/uv/).
 
 ```bash
-git clone https://github.com/Muhammad-Qasim-712/TaskManagementAppFastAPI.git
-cd TaskManagementAppFastAPI
+git clone https://github.com/Muhammad-Qasim-712/fastapi-task-manager.git
+cd fastapi-task-manager
 uv run fastapi dev main.py --port 8003
 ```
 
